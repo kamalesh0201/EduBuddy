@@ -1,0 +1,278 @@
+{
+  "user_1": {
+    "quizzes": [
+      {
+        "score": 33,
+        "weak_topics": [
+          "Algebra",
+          "Algebra"
+        ]
+      },
+      {
+        "score": 33,
+        "weak_topics": [
+          "Algebra",
+          "Algebra"
+        ]
+      },
+      {
+        "score": 0,
+        "weak_topics": [
+          "Algebra",
+          "Algebra",
+          "Algebra"
+        ]
+      },
+      {
+        "score": 0,
+        "weak_topics": [
+          "Algebra",
+          "Algebra",
+          "Algebra"
+        ]
+      },
+      {
+        "score": 0,
+        "weak_topics": [
+          "Algebra",
+          "Algebra",
+          "Algebra"
+        ]
+      },
+      {
+        "score": 0,
+        "weak_topics": [
+          "Algebra",
+          "Algebra",
+          "Algebra"
+        ]
+      }
+    ],
+    "weak_topics": {
+      "Algebra": 16
+    },
+    "preferences": {},
+    "logs": [
+      {
+        "type": "quiz",
+        "topic": "Algebra",
+        "result": {
+          "score": 33,
+          "weak_topics": [
+            "Algebra",
+            "Algebra"
+          ]
+        }
+      },
+      {
+        "type": "doubt",
+        "question": "What is algebra?",
+        "answer": {
+          "question": "What is algebra?",
+          "answer": "Simple explanation for: What is algebra?"
+        }
+      },
+      {
+        "type": "plan",
+        "plan": {
+          "days": 3,
+          "plan": {
+            "2025-11-19": [
+              "Algebra"
+            ],
+            "2025-11-20": [
+              "Geometry"
+            ],
+            "2025-11-21": [
+              "Trigonometry"
+            ]
+          }
+        }
+      },
+      {
+        "type": "quiz",
+        "topic": "Algebra",
+        "result": {
+          "score": 33,
+          "weak_topics": [
+            "Algebra",
+            "Algebra"
+          ]
+        }
+      },
+      {
+        "type": "doubt",
+        "question": "What is algebra?",
+        "answer": {
+          "question": "What is algebra?",
+          "answer": "Simple explanation for: What is algebra?"
+        }
+      },
+      {
+        "type": "plan",
+        "plan": {
+          "days": 3,
+          "plan": {
+            "2025-11-19": [
+              "Algebra"
+            ],
+            "2025-11-20": [
+              "Geometry"
+            ],
+            "2025-11-21": [
+              "Trigonometry"
+            ]
+          }
+        }
+      },
+      {
+        "type": "quiz",
+        "topic": "Algebra",
+        "result": {
+          "score": 0,
+          "weak_topics": [
+            "Algebra",
+            "Algebra",
+            "Algebra"
+          ]
+        }
+      },
+      {
+        "type": "doubt",
+        "question": "What is algebra?",
+        "answer": {
+          "question": "What is algebra?",
+          "answer": "Simple explanation for: What is algebra?"
+        }
+      },
+      {
+        "type": "plan",
+        "plan": {
+          "days": 3,
+          "plan": {
+            "2025-11-19": [
+              "Algebra"
+            ],
+            "2025-11-20": [
+              "Geometry"
+            ],
+            "2025-11-21": [
+              "Trigonometry"
+            ]
+          }
+        }
+      },
+      {
+        "type": "quiz",
+        "topic": "Algebra",
+        "result": {
+          "score": 0,
+          "weak_topics": [
+            "Algebra",
+            "Algebra",
+            "Algebra"
+          ]
+        }
+      },
+      {
+        "type": "doubt",
+        "question": "What is algebra?",
+        "answer": {
+          "question": "What is algebra?",
+          "answer": "Simple explanation for: What is algebra?"
+        }
+      },
+      {
+        "type": "plan",
+        "plan": {
+          "days": 3,
+          "plan": {
+            "2025-11-19": [
+              "Algebra"
+            ],
+            "2025-11-20": [
+              "Geometry"
+            ],
+            "2025-11-21": [
+              "Trigonometry"
+            ]
+          }
+        }
+      },
+      {
+        "type": "quiz",
+        "topic": "Algebra",
+        "result": {
+          "score": 0,
+          "weak_topics": [
+            "Algebra",
+            "Algebra",
+            "Algebra"
+          ]
+        }
+      },
+      {
+        "type": "doubt",
+        "question": "What is algebra?",
+        "answer": {
+          "question": "What is algebra?",
+          "answer": "Simple explanation for: What is algebra?"
+        }
+      },
+      {
+        "type": "plan",
+        "plan": {
+          "days": 3,
+          "plan": {
+            "2025-11-19": [
+              "Algebra"
+            ],
+            "2025-11-20": [
+              "Geometry"
+            ],
+            "2025-11-21": [
+              "Trigonometry"
+            ]
+          }
+        }
+      },
+      {
+        "type": "quiz",
+        "topic": "Algebra",
+        "result": {
+          "score": 0,
+          "weak_topics": [
+            "Algebra",
+            "Algebra",
+            "Algebra"
+          ]
+        }
+      },
+      {
+        "type": "doubt",
+        "question": "What is algebra?",
+        "answer": {
+          "question": "What is algebra?",
+          "answer": "Simple explanation for: What is algebra?"
+        }
+      },
+      {
+        "type": "plan",
+        "plan": {
+          "days": 3,
+          "plan": {
+            "2025-11-19": [
+              "Algebra"
+            ],
+            "2025-11-20": [
+              "Geometry"
+            ],
+            "2025-11-21": [
+              "Trigonometry"
+            ]
+          }
+        }
+      }
+    ]
+  }
+}
